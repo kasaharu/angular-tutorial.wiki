@@ -6,4 +6,6 @@ Welcome to the angular-tutorial wiki!
 
 # TypeScript
 
+* [TypeScript Ninja](http://typescript.ninja/typescript-in-definitelyland/)
+
 # Angular2
